@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#087f5b" />
+  <title>Fra9ja — Your people. Your space.</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="brand">Fra9ja<span>.</span></div>
+    <p>Your people. Your space. Your vibe. 🇳🇬</p>
+    <div class="hero-line">A community for sharing good vibes and ideas.</div>
+  </header>
+  <main class="shell">
+    <section id="setupNotice" class="notice hidden">
+      <strong>One setup step remains.</strong>
+      Add your Supabase project URL and public anon key in <code>src/config.js</code>, then reload.
+    </section>
+
+    <section id="authPanel" class="panel">
+      <h1>Join Fra9ja</h1>
+      <p class="muted">Create an account or sign in to join the community.</p>
+      <div class="tabs">
+        <button id="showSignup" class="tab active" type="button">Create account</button>
+        <button id="showLogin" class="tab" type="button">Sign in</button>
+      </div>
+      <form id="authForm">
+        <label id="nameWrap">Display name<input id="displayName" maxlength="40" autocomplete="nickname" placeholder="What should people call you?" required /></label>
+        <label>Email<input id="email" type="email" autocomplete="email" required /></label>
+        <label>Password<input id="password" type="password" minlength="8" autocomplete="new-password" required /></label>
+        <button class="primary" id="authSubmit" type="submit">Create my account</button>
+      </form>
+      <p id="authMessage" class="message" aria-live="polite"></p>
+      <p class="tiny">Use a password you don't use on other sites. Never share your password or verification codes.</p>
+    </section>
+
+    <section id="appPanel" class="hidden">
+      <div class="welcome panel">
+        <div><span class="eyebrow">WELCOME TO THE COMMUNITY</span><h1>What's happening?</h1><p class="muted">Be kind. Share thoughtfully. Keep personal information private.</p></div>
+        <button id="logout" class="secondary" type="button">Sign out</button>
+      </div>
+      <section class="panel">
+        <h2>Share a post</h2>
+        <form id="postForm">
+          <textarea id="postBody" maxlength="1200" rows="4" placeholder="What's on your mind? (1,200 characters max)" required></textarea>
+          <div class="form-foot"><span class="tiny">Posts are visible to signed-in community members.</span><button class="primary" type="submit">Publish post</button></div>
+        </form>
+        <p id="postMessage" class="message" aria-live="polite"></p>
+      </section>
+      <section class="feed-head"><h2>Community feed</h2><button id="refresh" class="secondary" type="button">Refresh</button></section>
+      <section id="feed" aria-live="polite"><div class="panel muted">Loading posts…</div></section>
+      <section class="panel profile-panel">
+        <h2>Your profile</h2>
+        <form id="profileForm">
+          <label>Display name<input id="profileName" maxlength="40" required /></label>
+          <label>Short bio<input id="profileBio" maxlength="160" placeholder="A little about you (optional)" /></label>
+          <button class="secondary" type="submit">Save profile</button>
+        </form>
+        <p id="profileMessage" class="message" aria-live="polite"></p>
+      </section>
+      <section class="panel safety">
+        <h2>Community safety</h2>
+        <p>If a post breaks the rules, use its Report button. Do not post your home address, phone number, school details, passwords, or live location.</p>
+        <p>Reports are sent to the community moderators. Fra9ja is an open-link community, so only share the link with people you trust.</p>
+      </section>
+    </section>
+    <footer>Fra9ja · Community prototype · Keep it respectful 🇳🇬</footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
