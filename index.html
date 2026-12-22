@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -13,6 +14,7 @@
     <p>Your people. Your space. Your vibe. 🇳🇬</p>
     <div class="hero-line">A community for sharing good vibes and ideas.</div>
   </header>
+
   <main class="shell">
     <section id="setupNotice" class="notice hidden">
       <strong>One setup step remains.</strong>
@@ -37,21 +39,126 @@
     </section>
 
     <section id="appPanel" class="hidden">
+      <div class="top-actions">
+        <a href="#communityFeed" aria-label="Search">🔍</a>
+        <a href="#notifications" aria-label="Notifications">🔔</a>
+        <a href="#profileSection" aria-label="Your profile">👤</a>
+      </div>
+
       <div class="welcome panel">
-        <div><span class="eyebrow">WELCOME TO THE COMMUNITY</span><h1>What's happening?</h1><p class="muted">Be kind. Share thoughtfully. Keep personal information private.</p></div>
+        <div>
+          <span class="eyebrow">WELCOME TO THE COMMUNITY</span>
+          <h1>What's happening?</h1>
+          <p class="muted">Be kind. Share thoughtfully. Keep personal information private.</p>
+        </div>
         <button id="logout" class="secondary" type="button">Sign out</button>
       </div>
-      <section class="panel">
+
+      <section class="panel" id="postComposer">
         <h2>Share a post</h2>
         <form id="postForm">
           <textarea id="postBody" maxlength="1200" rows="4" placeholder="What's on your mind? (1,200 characters max)" required></textarea>
-          <div class="form-foot"><span class="tiny">Posts are visible to signed-in community members.</span><button class="primary" type="submit">Publish post</button></div>
+          <div class="form-foot">
+            <span class="tiny">Posts are visible to signed-in community members.</span>
+            <button class="primary" type="submit">Publish post</button>
+          </div>
         </form>
         <p id="postMessage" class="message" aria-live="polite"></p>
       </section>
-      <section class="feed-head"><h2>Community feed</h2><button id="refresh" class="secondary" type="button">Refresh</button></section>
-      <section id="feed" aria-live="polite"><div class="panel muted">Loading posts…</div></section>
-      <section class="panel profile-panel">
+
+      <section class="feed-head" id="communityFeed">
+        <h2>Community feed</h2>
+        <button id="refresh" class="secondary" type="button">Refresh</button>
+      </section>
+      <section id="feed" aria-live="polite">
+        <div class="panel muted">Loading posts…</div>
+      </section>
+
+      <section class="panel" id="gamingHub">
+        <h2>🎮 Fra9ja Gaming Hub</h2>
+        <p class="muted">Meet players, build squads and connect with gaming communities.</p>
+        <div class="gaming-grid">
+          <div class="game-card">🔥 Free Fire</div>
+          <div class="game-card">🎯 Call of Duty Mobile</div>
+          <div class="game-card">⚡ Blood Strike</div>
+          <div class="game-card">🪖 PUBG Mobile</div>
+          <div class="game-card">⚽ eFootball</div>
+          <div class="game-card">📱 Mobile Legends</div>
+          <div class="game-card">🎮 Fortnite</div>
+          <div class="game-card">🕹️ Other Games</div>
+        </div>
+        <h3>Gaming features</h3>
+        <ul>
+          <li>Find teammates</li>
+          <li>Gaming chat</li>
+          <li>Squad recruitment</li>
+          <li>Tournaments</li>
+          <li>Clips and highlights</li>
+          <li>Leaderboards</li>
+        </ul>
+        <p class="tiny">Gaming communities are being set up. These features are not connected to live gaming data yet.</p>
+      </section>
+
+      <section class="panel" id="friendsSection">
+        <h2>👥 Friends</h2>
+        <p class="muted">Your connections and friend discovery will appear here.</p>
+      </section>
+
+      <section class="panel" id="messagesSection">
+        <h2>💬 Chats and Messages</h2>
+        <p class="muted">Private messaging will be added here.</p>
+      </section>
+
+      <section class="panel" id="menuSection">
+        <h2>☰ Menu</h2>
+        <div class="menu-links">
+          <a href="#profileSection">👤 Profile</a>
+          <a href="#groupsSection">👥 Groups</a>
+          <a href="#pagesSection">📄 Pages</a>
+          <a href="#marketplaceSection">🛍️ Marketplace</a>
+          <a href="#savedSection">🔖 Saved posts</a>
+          <a href="#notifications">🔔 Notifications</a>
+          <a href="#settingsSection">⚙️ Settings</a>
+          <a href="#helpSection">❓ Help and support</a>
+        </div>
+      </section>
+
+      <section class="panel" id="groupsSection">
+        <h2>Groups</h2>
+        <p class="muted">Community groups will appear here.</p>
+      </section>
+
+      <section class="panel" id="pagesSection">
+        <h2>Pages</h2>
+        <p class="muted">Pages will appear here.</p>
+      </section>
+
+      <section class="panel" id="marketplaceSection">
+        <h2>Marketplace</h2>
+        <p class="muted">Buy and sell features will be added here.</p>
+      </section>
+
+      <section class="panel" id="savedSection">
+        <h2>Saved posts</h2>
+        <p class="muted">Your saved posts will appear here.</p>
+      </section>
+
+      <section class="panel" id="notifications">
+        <h2>Notifications</h2>
+        <p class="muted">Your notifications will appear here.</p>
+      </section>
+
+      <section class="panel" id="settingsSection">
+        <h2>Settings</h2>
+        <p class="muted">Account settings will be added here.</p>
+      </section>
+
+      <section class="panel" id="helpSection">
+        <h2>Help and support</h2>
+        <p class="muted">Get help with your Fra9ja account here.</p>
+      </section>
+
+      <section class="panel profile-panel" id="profileSection">
         <h2>Your profile</h2>
         <form id="profileForm">
           <label>Display name<input id="profileName" maxlength="40" required /></label>
@@ -60,14 +167,25 @@
         </form>
         <p id="profileMessage" class="message" aria-live="polite"></p>
       </section>
+
       <section class="panel safety">
         <h2>Community safety</h2>
         <p>If a post breaks the rules, use its Report button. Do not post your home address, phone number, school details, passwords, or live location.</p>
-        <p>Reports are sent to the community moderators. Fra9ja is an open-link community, so only share the link with people you trust.</p>
       </section>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <a href="#communityFeed"><span>🏠</span><small>Home</small></a>
+        <a href="#friendsSection"><span>👥</span><small>Friends</small></a>
+        <a href="#postComposer"><span>➕</span><small>Create</small></a>
+        <a href="#gamingHub"><span>🎮</span><small>Gaming</small></a>
+        <a href="#messagesSection"><span>💬</span><small>Chats</small></a>
+        <a href="#menuSection"><span>☰</span><small>Menu</small></a>
+      </nav>
     </section>
-    <footer>Fra9ja · Community prototype · Keep it respectful 🇳🇬</footer>
+
+    <footer>Fra9ja · Your people. Your space. 🇳🇬</footer>
   </main>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
