@@ -117,3 +117,80 @@ section[id],
     padding-right: 0;
   }
 }
+/* FRA9JA DARK GREEN THEME */
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: #101815;
+  color: #f1f5f2;
+}
+
+.hero {
+  background: #14251d;
+  color: #f1f5f2;
+}
+
+.panel,
+.welcome {
+  background: #19251f;
+  color: #f1f5f2;
+  border-color: #294637;
+}
+
+h1, h2, h3, strong {
+  color: #e7f5ec;
+}
+
+p, .muted, .tiny {
+  color: #a7b8ae;
+}
+
+input, textarea {
+  background: #101815;
+  color: #f1f5f2;
+  border: 1px solid #355343;
+}
+
+button.primary {
+  background: #087f5b;
+  color: white;
+}
+
+button.secondary,
+.tab {
+  background: #23372c;
+  color: #e7f5ec;
+  border-color: #355343;
+}
+
+.game-card,
+.menu-links a {
+  background: #203329;
+  color: #b9f3d0;
+  border-color: #355343;
+}
+
+.bottom-nav {
+  background: #142019;
+  border-top: 1px solid #294637;
+}
+
+.bottom-nav a {
+  color: #a7b8ae;
+}
+
+.bottom-nav a span {
+  filter: grayscale(1);
+}
+
+.bottom-nav a:focus,
+.bottom-nav a:active {
+  color: #36d68b;
+}
+
+footer {
+  color: #a7b8ae;
+}
