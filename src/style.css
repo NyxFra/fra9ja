@@ -194,3 +194,56 @@ button.secondary,
 footer {
   color: #a7b8ae;
 }
+/* FRA9JA PROFESSIONAL BOTTOM NAVIGATION */
+
+.bottom-nav {
+  background: #101815;
+  border-top: 1px solid #294637;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.25);
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  padding: 9px 3px calc(9px + env(safe-area-inset-bottom));
+}
+
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #9AA9A0;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.bottom-nav a svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bottom-nav a small {
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bottom-nav a:focus,
+.bottom-nav a:active {
+  color: #36D68B;
+}
+
+@media (max-width: 380px) {
+  .bottom-nav a svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .bottom-nav a small {
+    font-size: 9px;
+  }
+}
