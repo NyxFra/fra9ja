@@ -39,21 +39,28 @@
     </section>
 
     <section id="appPanel" class="hidden">
-      <div class="top-actions">
-        <a href="#communityFeed" aria-label="Search">🔍</a>
-        <a href="#notifications" aria-label="Notifications">🔔</a>
-        <a href="#profileSection" aria-label="Your profile">👤</a>
-      </div>
+      <div class="top-actions" aria-label="Quick navigation">
+  <a href="#communityFeed" aria-label="Search">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"></circle>
+      <path d="m20 20-4-4"></path>
+    </svg>
+  </a>
 
-      <div class="welcome panel">
-        <div>
-          <span class="eyebrow">WELCOME TO THE COMMUNITY</span>
-          <h1>What's happening?</h1>
-          <p class="muted">Be kind. Share thoughtfully. Keep personal information private.</p>
-        </div>
-        <button id="logout" class="secondary" type="button">Sign out</button>
-      </div>
+  <a href="#notifications" aria-label="Notifications">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path>
+      <path d="M10 21h4"></path>
+    </svg>
+  </a>
 
+  <a href="#profileSection" aria-label="Your profile">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="8" r="4"></circle>
+      <path d="M4 21a8 8 0 0 1 16 0"></path>
+    </svg>
+  </a>
+      </div>
       <section class="panel" id="postComposer">
         <h2>Share a post</h2>
         <form id="postForm">
