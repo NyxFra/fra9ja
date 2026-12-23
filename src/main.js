@@ -151,3 +151,4 @@ if (!configured) {
   $("authMessage").textContent = result + (error ? " — " + error.message : "");
   renderSession(data?.session?.user || null);
 });
+}
