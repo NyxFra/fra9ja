@@ -45,7 +45,7 @@ if (!configured) {
     finally { $("authSubmit").disabled = false; }
   });
 
-  $("logout").addEventListener("click", () => supabase.auth.signOut());
+  if ($("logout")) $("logout").addEventListener("click", () => supabase.auth.signOut());
   $("refresh").addEventListener("click", loadFeed);
 
   async function ensureProfile(user) {
