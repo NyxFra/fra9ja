@@ -125,11 +125,21 @@ if (!configured) {
     message("profileMessage", error ? error.message : "Profile saved.", !!error);
   });
 
-  async function renderSession(user) {
-    currentUser = user;
-    $("authPanel").classList.toggle("hidden", !!user);
-    $("appPanel").classList.toggle("hidden", !user);
-    if (user) { await ensureProfile(user); await loadFeed(); }
+  function renderSession(user) {
+  currentUser = user;
+
+  $("authPanel").classList.toggle("hidden", !!user);
+  $("appPanel").classList.toggle("hidden", !user);
+
+  if (user) {
+    ensureProfile(user).catch(error => {
+      console.error("Profile setup failed:", error);
+    });
+
+    loadFeed().catch(error => {
+      console.error("Feed loading failed:", error);
+    });
+  }
   }
   supabase.auth.onAuthStateChange((_event, session) => {
   setTimeout(() => {
