@@ -146,5 +146,7 @@ if (!configured) {
     renderSession(session?.user || null);
   }, 0);
 });
-  supabase.auth.getSession().then(({ data }) => renderSession(data.session?.user || null));
-}
+  supabase.auth.getSession().then(({ data, error }) => {
+  console.log("SESSION CHECK:", data?.session ? "Session found" : "No session", error);
+  renderSession(data.session?.user || null);
+});
