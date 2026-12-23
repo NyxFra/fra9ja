@@ -131,6 +131,10 @@ if (!configured) {
     $("appPanel").classList.toggle("hidden", !user);
     if (user) { await ensureProfile(user); await loadFeed(); }
   }
-  supabase.auth.onAuthStateChange((_event, session) => { renderSession(session?.user || null); });
+  supabase.auth.onAuthStateChange((_event, session) => {
+  setTimeout(() => {
+    renderSession(session?.user || null);
+  }, 0);
+});
   supabase.auth.getSession().then(({ data }) => renderSession(data.session?.user || null));
 }
